@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom components and utilities */
+@layer components {
+  .btn {
+    @apply inline-flex items-center gap-2 px-4 py-2 border-0 rounded-lg text-base font-medium cursor-pointer transition-all duration-200 no-underline;
+  }
+  
+  .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700 hover:-translate-y-0.5 hover:shadow-md;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-gray-900 border border-gray-300 hover:bg-gray-50 hover:border-gray-400;
+  }
+  
+  .btn:disabled {
+    @apply opacity-60 cursor-not-allowed;
+  }
+  
+  .step-card {
+    @apply bg-white rounded-lg p-8 shadow-md border border-gray-200;
+  }
+  
+  .input-group {
+    @apply mb-6;
+  }
+  
+  .input-group label {
+    @apply block mb-2 font-medium text-gray-900;
+  }
+  
+  .input-group input,
+  .input-group select {
+    @apply w-full p-4 border border-gray-300 rounded-lg text-base bg-white transition-colors duration-200 focus:outline-none focus:border-blue-600 focus:ring-4 focus:ring-blue-100;
+  }
+  
+  .icon {
+    @apply w-5 h-5 flex-shrink-0;
+  }
+  
+  .spinning {
+    @apply animate-spin;
+  }
+}
+
+/* Custom animations and utilities */
+@layer utilities {
+  .markdown-content h1 {
+    @apply text-3xl font-bold mb-6 text-gray-900 border-b-2 border-gray-200 pb-2;
+  }
+  
+  .markdown-content h2 {
+    @apply text-2xl font-semibold mt-8 mb-6 text-gray-900;
+  }
+  
+  .markdown-content h3 {
+    @apply text-xl font-semibold mt-6 mb-4 text-gray-900;
+  }
+  
+  .markdown-content p {
+    @apply mb-6 text-gray-900;
+  }
+  
+  .markdown-content ul,
+  .markdown-content ol {
+    @apply mb-6 pl-8;
+  }
+  
+  .markdown-content li {
+    @apply mb-2 text-gray-900;
+  }
+  
+  .markdown-content strong {
+    @apply font-semibold text-blue-600;
+  }
+  
+  .markdown-content code {
+    @apply bg-gray-100 border border-gray-300 px-1 py-0.5 rounded text-sm font-mono text-gray-900;
+  }
+  
+  .markdown-content pre {
+    @apply bg-gray-900 border border-gray-300 rounded-lg p-6 overflow-x-auto mb-6;
+  }
+  
+  .markdown-content pre code {
+    @apply bg-transparent border-none p-0 text-gray-100;
+  }
+  
+  .markdown-content blockquote {
+    @apply border-l-4 border-blue-600 pl-6 my-6 italic text-gray-600;
+  }
+  
+  .markdown-content hr {
+    @apply border-none border-t border-gray-300 my-8;
+  }
+}
